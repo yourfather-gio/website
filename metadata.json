@@ -1,0 +1,5 @@
+{
+  "name": "Ballenoil Barcelona - 24h Gas Station",
+  "description": "Modern, high-conversion website for Ballenoil Barcelona gas station, optimized for inbound calls and directions.",
+  "requestFramePermissions": ["geolocation"]
+}
